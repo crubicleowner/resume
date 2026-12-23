@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Всеволод Смирнов, AI-разработчик</title>
+<meta name="description" content="AI-разработчик: превращаю идею в работающий продукт вместе с ИИ-агентами">
+<meta name="theme-color" content="#020806">
+<link rel="icon" href="favicon.ico?v=a7c334cf" sizes="32x32"><link rel="icon" href="favicon.svg?v=4bdf4973" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=af072f6d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css?v=22f572ed">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+<link rel="preload" id="heroData" href="assets/hero.bin?v=443cb599" as="fetch" crossorigin>
+</head>
+<body class="loading">
+<header>
+  <span class="name">Всеволод Смирнов</span>
+  <nav aria-label="Разделы"></nav>
+  <button id="sound" type="button" aria-pressed="false">Звук выкл</button>
+</header>
+
+<!-- Содержимое окон. Порядок здесь = порядок в карусели. -->
+<main id="ring" aria-label="Разделы резюме">
+  <section class="win" id="about" data-title="Обо мне">
+    <h2>AI‑разработчик</h2>
+    <p>Превращаю идею в работающий продукт: от интерфейса до запуска.</p>
+    <p>Код пишут ИИ‑агенты, я ставлю задачи, проверяю и отвечаю за результат.</p>
+    <p>Быстро берусь за новое: сайты, боты, Android, игры, инженерные расчёты.</p>
+    <div class="more">
+      <p class="intro">Беру идею, раскладываю её на задачи и веду ИИ‑агентов до рабочего продукта. Код пишут они, за результат отвечаю я.</p>
+      <div class="grid">
+        <div><h3>Что получает команда</h3><p>Человека, который закрывает весь путь: интерфейс, сервер, базу данных, проверку и запуск. Идею можно быстро увидеть в работе, а не в презентации.</p></div>
+        <div><h3>Как я работаю</h3><p>Сначала небольшой кусок, который уже запускается. Потом проверка, правки и следующий кусок. Так ошибки видно рано, пока их легко исправить.</p></div>
+        <div><h3>За что берусь</h3><p>Сайты, Telegram‑боты и Mini Apps, приложения для Android и компьютера, игры, 3D и инженерные расчёты.</p></div>
+        <div><h3>Честно про ИИ</h3><p>Я не скрываю, что код пишут агенты. Моя работа: точно поставить задачу, заметить ошибку, проверить и довести до запуска.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="win" id="skills" data-title="Навыки">
+    <h2>Навыки</h2>
+    <p class="lead">Главный навык: вайб‑кодинг. Веду ИИ‑агентов от задачи до запуска.</p>
+    <dl>
+      <div><dt>Постановка</dt><dd>Задачи, спецификации, правила</dd></div>
+      <div><dt>Сборка</dt><dd>Интерфейс, сервер, база, оплата</dd></div>
+      <div><dt>Проверка</dt><dd>Автотесты, браузер, ручные сценарии</dd></div>
+      <div><dt>Запуск</dt><dd>Docker, свой сервер, бэкапы, CI</dd></div>
+    </dl>
+    <div class="more">
+      <p class="intro">Вайб‑кодинг для меня не «попросил и получил», а процесс: постановка, сборка, проверка, запуск.</p>
+      <div class="grid">
+        <div><h3>Постановка задач</h3><p>Разбиваю идею на части, пишу спецификации и правила, по которым агенты работают в проекте. Решения записываю, чтобы к ним можно было вернуться.</p></div>
+        <div><h3>Работа с агентами</h3><p>Веду Claude и Codex через большие задачи, делю работу между несколькими агентами, проверяю их код и возвращаю на доработку.</p></div>
+        <div><h3>Сборка продукта</h3><p>Интерфейс, сервер, база данных, вход и роли, админка, приём оплаты, уведомления и связь с внешними сервисами.</p></div>
+        <div><h3>Проверка</h3><p>Больше 600 автотестов в моих репозиториях, сценарии в браузере через Playwright и ручная проверка на разных экранах.</p></div>
+        <div><h3>Запуск и поддержка</h3><p>Docker, свой сервер, HTTPS, резервные копии, автоматическая проверка кода перед выпуском.</p></div>
+        <div><h3>Визуал и движение</h3><p>Интерфейсы, 3D-персонажи, анимация и звук. Этот сайт сделан так же: герой, движения и звуки собраны кодом.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="win" id="stack" data-title="Технологии">
+    <h2>Технологии</h2>
+    <dl>
+      <div><dt>Веб</dt><dd>React, Next.js, TypeScript, Three.js</dd></div>
+      <div><dt>Сервер</dt><dd>Python, FastAPI, Go, PostgreSQL</dd></div>
+      <div><dt>Telegram</dt><dd>Боты и Mini Apps, aiogram</dd></div>
+      <div><dt>Приложения</dt><dd>Android на Kotlin, Windows, macOS</dd></div>
+      <div><dt>ИИ</dt><dd>OpenAI API, Ollama, Whisper</dd></div>
+      <div><dt>Расчёты</dt><dd>OpenFOAM, scikit-learn, оптимизация</dd></div>
+      <div><dt>3D и игры</dt><dd>Blender, разработка игр</dd></div>
+      <div><dt>Анимация</dt><dd>GSAP, Motion, Motion Canvas</dd></div>
+    </dl>
+    <div class="more">
+      <p class="intro">Технологии, с которыми я работаю вместе с ИИ‑агентами.</p>
+      <div class="grid">
+        <div><h3>Веб</h3><p>TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Three.js.</p></div>
+        <div><h3>Сервер и данные</h3><p>Python: FastAPI, Flask, SQLAlchemy. Go. PostgreSQL, Redis, SQLite.</p></div>
+        <div><h3>Telegram</h3><p>Боты на aiogram и grammY, Mini Apps, модерация чатов, оплата.</p></div>
+        <div><h3>Приложения</h3><p>Android на Kotlin, Windows на Go и Wails, macOS и Windows на Python и PySide6.</p></div>
+        <div><h3>Искусственный интеллект</h3><p>OpenAI API, локальные модели через Ollama, распознавание речи Whisper, анализ видео MediaPipe и OpenCV.</p></div>
+        <div><h3>Инженерные расчёты</h3><p>OpenFOAM, оптимизация формы алгоритмом NSGA-II, scikit-learn, обработка 3D-сеток, build123d.</p></div>
+        <div><h3>3D, игры и анимация</h3><p>Blender со скриптами на Python, разработка игр, GSAP, Motion, Motion Canvas, Web Audio.</p></div>
+        <div><h3>Сеть и запуск</h3><p>Docker, nginx, Caddy, GitHub Actions, WireGuard, Linux-сервер.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="win" id="education" data-title="Образование">
+    <h2>Образование</h2>
+    <dl>
+      <div><dt>Сейчас</dt><dd>СПбГМТУ, магистратура, 1 курс: VR, AR и ИИ</dd></div>
+      <div><dt>2026</dt><dd>СПбГМТУ, бакалавр, кораблестроение и океанотехника</dd></div>
+      <div><dt>2026</dt><dd>Переподготовка: специалист в сфере ИКТ</dd></div>
+    </dl>
+    <div class="more">
+      <p class="intro">Инженерная база в кораблестроении. Сейчас учусь в магистратуре на стыке виртуальной реальности и искусственного интеллекта.</p>
+      <div class="grid">
+        <div><h3>Магистратура, 1 курс</h3><p>Технологии виртуальной и дополненной реальности и искусственный интеллект.</p><p>Санкт-Петербургский государственный морской технический университет.</p></div>
+        <div><h3>Бакалавр, 2026</h3><p>Кораблестроение, океанотехника и системотехника объектов морской инфраструктуры.</p><p>Санкт-Петербургский государственный морской технический университет.</p></div>
+        <div><h3>Профессиональная переподготовка, 2026</h3><p>Квалификация: специалист службы или подразделения в сфере информационно-коммуникационных технологий.</p></div>
+        <div><h3>Повышение квалификации</h3><p>Современные технологии и инновации в морской энергетике и судостроении.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="win" id="contacts" data-title="Контакты">
+    <h2>Контакты</h2>
+    <dl>
+      <div><dt>Telegram</dt><dd>@godmodeeeee</dd></div>
+      <div><dt>Почта</dt><dd>sevasmirnov91@gmail.com</dd></div>
+      <div><dt>GitHub</dt><dd>crubicleowner</dd></div>
+    </dl>
+    <div class="more">
+      <p class="intro">Напишите, если нужен человек, который доведёт идею до рабочего продукта.</p>
+      <div class="grid">
+        <div><h3>Telegram</h3><p><a href="https://t.me/godmodeeeee" target="_blank" rel="noopener">@godmodeeeee</a></p></div>
+        <div><h3>Почта</h3><p><a href="mailto:sevasmirnov91@gmail.com">sevasmirnov91@gmail.com</a></p></div>
+        <div><h3>GitHub</h3><p><a href="https://github.com/crubicleowner" target="_blank" rel="noopener">github.com/crubicleowner</a></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Карточка на весь экран. Содержимое берётся из блока .more внутри окна. -->
+<dialog id="full" tabindex="-1" aria-labelledby="fullTitle">
+  <div class="fbar"><div class="dots"><button class="red" type="button" aria-label="Закрыть"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 3.5l5 5M8.5 3.5l-5 5"/></svg></button><button class="yellow" type="button" aria-label="Свернуть"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.8 6h6.4"/></svg></button><button class="green" type="button" aria-label="Выйти из полного экрана"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6.8 2.6v2.6h2.6M5.2 9.4V6.8H2.6"/></svg></button></div><b></b></div>
+  <div class="fbody"><article><h2 id="fullTitle"></h2><div class="fmore"></div></article></div>
+</dialog>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<div class="controls" role="group" aria-label="Карусель">
+  <button id="prev" aria-label="Предыдущее окно">←</button>
+  <output id="count" aria-live="polite">1 / 5</output>
+  <button id="next" aria-label="Следующее окно">→</button>
+</div>
+<button id="skip">Пропустить</button>
+<p id="load" role="status">Загрузка</p>
+
+<script src="audio.js?v=da194926"></script>
+<script src="app.js?v=cae7a937"></script>
+</body>
+</html>
